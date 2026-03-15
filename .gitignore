@@ -67,3 +67,4 @@ ehthumbs.db
 *.log
 .env
 .env.local
+hf_upload.py
