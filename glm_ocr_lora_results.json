@@ -1,0 +1,1548 @@
+{
+  "model": "zai-org/GLM-OCR (base, no fine-tuning)",
+  "num_samples": 220,
+  "cer": 0.2602311777569509,
+  "exact_match": 0.5590909090909091,
+  "per_sample": [
+    {
+      "book": "YamatoNoHane",
+      "page_idx": 89,
+      "gt_text": "またクリア",
+      "prediction": "またクリア",
+      "cer": 0.0
+    },
+    {
+      "book": "YamatoNoHane",
+      "page_idx": 89,
+      "gt_text": "こいつ！",
+      "prediction": "こいつ！",
+      "cer": 0.0
+    },
+    {
+      "book": "YamatoNoHane",
+      "page_idx": 54,
+      "gt_text": "知らないくせに",
+      "prediction": "知らないくせに",
+      "cer": 0.0
+    },
+    {
+      "book": "YamatoNoHane",
+      "page_idx": 54,
+      "gt_text": "ねー早坂センパイ怒ってない？",
+      "prediction": "ねー早坂センパイ怒ってない？",
+      "cer": 0.0
+    },
+    {
+      "book": "YamatoNoHane",
+      "page_idx": 54,
+      "gt_text": "何も",
+      "prediction": "何も",
+      "cer": 0.0
+    },
+    {
+      "book": "YamatoNoHane",
+      "page_idx": 43,
+      "gt_text": "ちょっと大和危な…",
+      "prediction": "ちょっと大和危な…",
+      "cer": 0.0
+    },
+    {
+      "book": "YamatoNoHane",
+      "page_idx": 43,
+      "gt_text": "よしっ今度かりてこよっ",
+      "prediction": "よしっ今度かりてこよっ",
+      "cer": 0.0
+    },
+    {
+      "book": "YamatoNoHane",
+      "page_idx": 43,
+      "gt_text": "撫子ストロークのことなんだけどさー",
+      "prediction": "撫子ストロークのことなんだけどさー",
+      "cer": 0.0
+    },
+    {
+      "book": "EienNoWith",
+      "page_idx": 44,
+      "gt_text": "行っていいのよ？アイ　今日から　またこの人たちがあなたの家族になるんだから　ね？",
+      "prediction": "行っていいのよ？アイ　今日からまたこの人たちがあなたの家族になるんだから　ね？",
+      "cer": 0.0
+    },
+    {
+      "book": "EienNoWith",
+      "page_idx": 77,
+      "gt_text": "だったら好きにすればいい",
+      "prediction": "だったら好きにすればいい",
+      "cer": 0.0
+    },
+    {
+      "book": "EienNoWith",
+      "page_idx": 77,
+      "gt_text": "アイと一緒に……",
+      "prediction": "アイと一緒に……",
+      "cer": 0.0
+    },
+    {
+      "book": "EienNoWith",
+      "page_idx": 77,
+      "gt_text": "聞きたくない!!",
+      "prediction": "聞きたくない！！",
+      "cer": 0.25
+    },
+    {
+      "book": "Akuhamu",
+      "page_idx": 79,
+      "gt_text": "いや\nやんないから！\nつーかソレ\n言って\n大丈夫なの!?",
+      "prediction": "いややんないから！コーかソレ言って大丈夫なの！？",
+      "cer": 0.125
+    },
+    {
+      "book": "Akuhamu",
+      "page_idx": 79,
+      "gt_text": "だから何で\n小さいの!?",
+      "prediction": "だから何で小さいの!?",
+      "cer": 0.0
+    },
+    {
+      "book": "Akuhamu",
+      "page_idx": 79,
+      "gt_text": "よっ　読んで\nくれるだけで\nありがたいでしょ",
+      "prediction": "よっ　読んでくれるだけでありがたいでしょ",
+      "cer": 0.0
+    },
+    {
+      "book": "Akuhamu",
+      "page_idx": 46,
+      "gt_text": "ラメ入り",
+      "prediction": "ラメ入り",
+      "cer": 0.0
+    },
+    {
+      "book": "Akuhamu",
+      "page_idx": 46,
+      "gt_text": "もーーっ　折角の\nチャンスじゃん",
+      "prediction": "もーーーっ　折角のチャンスじゃん",
+      "cer": 0.07142857142857142
+    },
+    {
+      "book": "Akuhamu",
+      "page_idx": 46,
+      "gt_text": "作戦",
+      "prediction": "作戦",
+      "cer": 0.0
+    },
+    {
+      "book": "LancelotFullThrottle",
+      "page_idx": 37,
+      "gt_text": "ぼっちゃまは鬼畜です‼",
+      "prediction": "ぼっちゃまは鬼畜です！！",
+      "cer": 0.18181818181818182
+    },
+    {
+      "book": "LancelotFullThrottle",
+      "page_idx": 37,
+      "gt_text": "ランスロットさんもういいです‼自分もう十分っス‼",
+      "prediction": "ランスロットさんもういいです!!自分もう十分っス!!!",
+      "cer": 0.20833333333333334
+    },
+    {
+      "book": "LancelotFullThrottle",
+      "page_idx": 37,
+      "gt_text": "そそんな奴はさっきからひどい侮蔑の言葉をぼっちゃまに",
+      "prediction": "そそんな奴はさっきからひどい侮蔑の言葉をおっちゃまに",
+      "cer": 0.038461538461538464
+    },
+    {
+      "book": "LancelotFullThrottle",
+      "page_idx": 10,
+      "gt_text": "ああぼっちゃま頭だけでどちらに!?",
+      "prediction": "ああ　ほっちゃま\n頭だけでどちらに!?",
+      "cer": 0.058823529411764705
+    },
+    {
+      "book": "LancelotFullThrottle",
+      "page_idx": 10,
+      "gt_text": "え？",
+      "prediction": "え？",
+      "cer": 0.0
+    },
+    {
+      "book": "LancelotFullThrottle",
+      "page_idx": 10,
+      "gt_text": "薬の中にナノマシンを入れ順々に全身の機械化をー",
+      "prediction": "菊の中にナノマシンを入れ　順々に全身の機械化を――",
+      "cer": 0.13043478260869565
+    },
+    {
+      "book": "LancelotFullThrottle",
+      "page_idx": 29,
+      "gt_text": "さぁ踏みつぶしちゃうんだからー",
+      "prediction": "さあ　踏み潰しちゃうんだからーー",
+      "cer": 0.26666666666666666
+    },
+    {
+      "book": "LancelotFullThrottle",
+      "page_idx": 29,
+      "gt_text": "へ？合体？",
+      "prediction": "へ？　合体？",
+      "cer": 0.0
+    },
+    {
+      "book": "LancelotFullThrottle",
+      "page_idx": 29,
+      "gt_text": "な？す吸い込まれるー‼",
+      "prediction": "な？　す吸い込まれるー‼",
+      "cer": 0.0
+    },
+    {
+      "book": "Jyovolley",
+      "page_idx": 45,
+      "gt_text": "望む所じゃない",
+      "prediction": "望む所じゃない",
+      "cer": 0.0
+    },
+    {
+      "book": "Jyovolley",
+      "page_idx": 45,
+      "gt_text": "・・・・あの子うちのメンツ見て笑ってるわよ",
+      "prediction": "・・・・あの子うちのメンツ見て笑ってるわよ",
+      "cer": 0.0
+    },
+    {
+      "book": "Jyovolley",
+      "page_idx": 45,
+      "gt_text": "ジャンプもね・・・・",
+      "prediction": "ジャンプもね・・・・",
+      "cer": 0.0
+    },
+    {
+      "book": "Jyovolley",
+      "page_idx": 85,
+      "gt_text": "ど・・・・どう！？目白さんっ",
+      "prediction": "ど・・・・どう！？目白さんっ",
+      "cer": 0.0
+    },
+    {
+      "book": "Jyovolley",
+      "page_idx": 85,
+      "gt_text": "あの高さから急角度で打ちおろされては・・・・！",
+      "prediction": "あの高さから急角度で打ちおろされては……！",
+      "cer": 0.17391304347826086
+    },
+    {
+      "book": "Jyovolley",
+      "page_idx": 85,
+      "gt_text": "これで準備は整ったわ・・・・・・",
+      "prediction": "これで準備は整ったわ・・・・・・",
+      "cer": 0.0
+    },
+    {
+      "book": "JangiriPonpon",
+      "page_idx": 20,
+      "gt_text": "いつもすまんな・・・・",
+      "prediction": "いつもすまんな・・・・",
+      "cer": 0.0
+    },
+    {
+      "book": "JangiriPonpon",
+      "page_idx": 20,
+      "gt_text": "実は・・・・\n入道さん・・・・",
+      "prediction": "実は・・・・\n入道さん・・・・",
+      "cer": 0.0
+    },
+    {
+      "book": "JangiriPonpon",
+      "page_idx": 59,
+      "gt_text": "おい出てきやがれ",
+      "prediction": "おい出てきやがれ",
+      "cer": 0.0
+    },
+    {
+      "book": "JangiriPonpon",
+      "page_idx": 59,
+      "gt_text": "なんだと言ってるのかね？",
+      "prediction": "なんだと言っとるのかね？",
+      "cer": 0.08333333333333333
+    },
+    {
+      "book": "JangiriPonpon",
+      "page_idx": 48,
+      "gt_text": "友樹君\n君のおかげだ！\nこれでわが社は大きく一歩前進した!!",
+      "prediction": "友樹君君のおかげだ！これでわが社は大きく一歩前進した！！",
+      "cer": 0.07142857142857142
+    },
+    {
+      "book": "JangiriPonpon",
+      "page_idx": 48,
+      "gt_text": "こいつは記事になるぞ！",
+      "prediction": "こいつは記事になるぞ！",
+      "cer": 0.0
+    },
+    {
+      "book": "GakuenNoise",
+      "page_idx": 7,
+      "gt_text": "ＨＲの前には教室へ来るように！",
+      "prediction": "ＨＲの前に教室へ来るように！",
+      "cer": 0.06666666666666667
+    },
+    {
+      "book": "GakuenNoise",
+      "page_idx": 7,
+      "gt_text": "追々わかっていくわ…",
+      "prediction": "追々わかっていくわ…",
+      "cer": 0.0
+    },
+    {
+      "book": "GakuenNoise",
+      "page_idx": 7,
+      "gt_text": "嘩形くんのクラスは高田の担当する１年１３組！",
+      "prediction": "噂形くんの歩けるスは高田の担当ラグ１年１十三組！",
+      "cer": 0.36363636363636365
+    },
+    {
+      "book": "GakuenNoise",
+      "page_idx": 29,
+      "gt_text": "何ィーーーーーーッ!!!",
+      "prediction": "何ィーーーーーーーーッ！！！",
+      "cer": 0.4166666666666667
+    },
+    {
+      "book": "GakuenNoise",
+      "page_idx": 29,
+      "gt_text": "イヤほら公園入れねェしさ\nイミねーじゃんと思って制服と一緒にポイッと…\n無くした",
+      "prediction": "イヤほら公園入れねェしさイミねーじゃんと思って　制服と一緒にボイッと…　僕にか",
+      "cer": 0.13157894736842105
+    },
+    {
+      "book": "GakuenNoise",
+      "page_idx": 29,
+      "gt_text": "金入れるトコもなかったし不良品じゃねェのかなァ…",
+      "prediction": "金入れるトコじなかったし不良品もやねェのかなァ…",
+      "cer": 0.125
+    },
+    {
+      "book": "GakuenNoise",
+      "page_idx": 4,
+      "gt_text": "嘩形 弾\n15歳…",
+      "prediction": "嘩形弾１５歳…",
+      "cer": 0.2857142857142857
+    },
+    {
+      "book": "GakuenNoise",
+      "page_idx": 4,
+      "gt_text": "連行いたしましたッ!!!",
+      "prediction": "速行いたしましたッ！！！",
+      "cer": 0.3333333333333333
+    },
+    {
+      "book": "GakuenNoise",
+      "page_idx": 4,
+      "gt_text": "共生学園編入者１名ッ!!",
+      "prediction": "共生学園獨入者１名ッ！！",
+      "cer": 0.25
+    },
+    {
+      "book": "DualJustice",
+      "page_idx": 50,
+      "gt_text": "ちょ…な…何…！？",
+      "prediction": "ちょ…な…何…!?",
+      "cer": 0.2222222222222222
+    },
+    {
+      "book": "DualJustice",
+      "page_idx": 50,
+      "gt_text": "何の冗談よ…！？",
+      "prediction": "何の…冗談よ…!?",
+      "cer": 0.375
+    },
+    {
+      "book": "DualJustice",
+      "page_idx": 82,
+      "gt_text": "出たわね化物！",
+      "prediction": "出たわね化物！",
+      "cer": 0.0
+    },
+    {
+      "book": "DualJustice",
+      "page_idx": 82,
+      "gt_text": "ー悪魔獣！",
+      "prediction": "悪魔獣",
+      "cer": 0.4
+    },
+    {
+      "book": "DualJustice",
+      "page_idx": 82,
+      "gt_text": "性懲りもなく！！",
+      "prediction": "性態りもなく!!",
+      "cer": 0.375
+    },
+    {
+      "book": "DualJustice",
+      "page_idx": 58,
+      "gt_text": "悪魔獣を倒して",
+      "prediction": "悪魔獣を倒して",
+      "cer": 0.0
+    },
+    {
+      "book": "DualJustice",
+      "page_idx": 58,
+      "gt_text": "僕の名前は神宮ライ",
+      "prediction": "僕の名前は神宮ライ",
+      "cer": 0.0
+    },
+    {
+      "book": "DualJustice",
+      "page_idx": 58,
+      "gt_text": "君のサポートをさせてもらうよ",
+      "prediction": "君のサポートをさせてもらうよ",
+      "cer": 0.0
+    },
+    {
+      "book": "TennenSenshiG",
+      "page_idx": 74,
+      "gt_text": "うむ、この建物の中だ。",
+      "prediction": "うむ、この建物の中だ。",
+      "cer": 0.0
+    },
+    {
+      "book": "TennenSenshiG",
+      "page_idx": 74,
+      "gt_text": "い、いや、それどころじゃなくて……",
+      "prediction": "いやいやそれどころじゃなくて……",
+      "cer": 0.11764705882352941
+    },
+    {
+      "book": "TennenSenshiG",
+      "page_idx": 74,
+      "gt_text": "ちょつとケンち!!",
+      "prediction": "ちょっとケンち！！",
+      "cer": 0.3333333333333333
+    },
+    {
+      "book": "TennenSenshiG",
+      "page_idx": 51,
+      "gt_text": "勉強手伝おっか？",
+      "prediction": "勉強手伝おっか？",
+      "cer": 0.0
+    },
+    {
+      "book": "TennenSenshiG",
+      "page_idx": 51,
+      "gt_text": "はあ…すんません。",
+      "prediction": "はあ…すんません。",
+      "cer": 0.0
+    },
+    {
+      "book": "TennenSenshiG",
+      "page_idx": 51,
+      "gt_text": "怪人コップ男",
+      "prediction": "怪人コップ男",
+      "cer": 0.0
+    },
+    {
+      "book": "TennenSenshiG",
+      "page_idx": 46,
+      "gt_text": "ケ……ケンジさん！",
+      "prediction": "ケ……ケンジさん！",
+      "cer": 0.0
+    },
+    {
+      "book": "TennenSenshiG",
+      "page_idx": 46,
+      "gt_text": "ヌ……そうか。",
+      "prediction": "ス……そうか。",
+      "cer": 0.14285714285714285
+    },
+    {
+      "book": "DollGun",
+      "page_idx": 20,
+      "gt_text": "ドールガンだ",
+      "prediction": "ドールガンだ",
+      "cer": 0.0
+    },
+    {
+      "book": "DollGun",
+      "page_idx": 20,
+      "gt_text": "プラハの春で右腕を失った",
+      "prediction": "ブラハの春で右腕を失った",
+      "cer": 0.08333333333333333
+    },
+    {
+      "book": "DollGun",
+      "page_idx": 20,
+      "gt_text": "―――マークの位置！",
+      "prediction": "ワークの位置！",
+      "cer": 0.4
+    },
+    {
+      "book": "DollGun",
+      "page_idx": 87,
+      "gt_text": "これだ！",
+      "prediction": "これだ！",
+      "cer": 0.0
+    },
+    {
+      "book": "DollGun",
+      "page_idx": 87,
+      "gt_text": "あ…",
+      "prediction": "あ…",
+      "cer": 0.0
+    },
+    {
+      "book": "DollGun",
+      "page_idx": 87,
+      "gt_text": "ドールガンを…たった一人の私達の父を…　パパを悪く言う奴は",
+      "prediction": "ドールガンを…たった一人の私達の父を…パパを悪く言う奴は",
+      "cer": 0.0
+    },
+    {
+      "book": "DollGun",
+      "page_idx": 54,
+      "gt_text": "くっそ―――！",
+      "prediction": "くっそーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー",
+      "cer": 72.71428571428571
+    },
+    {
+      "book": "DollGun",
+      "page_idx": 54,
+      "gt_text": "くっ…",
+      "prediction": "くっ…",
+      "cer": 0.0
+    },
+    {
+      "book": "DollGun",
+      "page_idx": 54,
+      "gt_text": "ＹＥＳ",
+      "prediction": "ＹＥＳ",
+      "cer": 0.0
+    },
+    {
+      "book": "TsubasaNoKioku",
+      "page_idx": 87,
+      "gt_text": "おどかすなんてズルイ！",
+      "prediction": "おどかすなんてズルィ！",
+      "cer": 0.09090909090909091
+    },
+    {
+      "book": "TsubasaNoKioku",
+      "page_idx": 87,
+      "gt_text": "あのワシバカじゃないの？",
+      "prediction": "あのワシバカじゃないの？",
+      "cer": 0.0
+    },
+    {
+      "book": "TsubasaNoKioku",
+      "page_idx": 87,
+      "gt_text": "それに長けている者がいちばん恐ろしく強いやつだ",
+      "prediction": "それに長戻している者がいちばん恐ろしく強いやつだ",
+      "cer": 0.08695652173913043
+    },
+    {
+      "book": "TsubasaNoKioku",
+      "page_idx": 92,
+      "gt_text": "それと引き換えにここで得たものは「怠惰」だけ",
+      "prediction": "それと引き変えに\n「気盛」だけだものは\n「気盛」だけ",
+      "cer": 0.45454545454545453
+    },
+    {
+      "book": "TsubasaNoKioku",
+      "page_idx": 92,
+      "gt_text": "おまえオレにいっていたのか？",
+      "prediction": "おまえはオレにいっていたのか？",
+      "cer": 0.07142857142857142
+    },
+    {
+      "book": "PlatinumJungle",
+      "page_idx": 37,
+      "gt_text": "桐！",
+      "prediction": "桐！",
+      "cer": 0.0
+    },
+    {
+      "book": "PlatinumJungle",
+      "page_idx": 37,
+      "gt_text": "まずい！摩緒に引きずられて地霊がでてきた",
+      "prediction": "まずい！摩緒に弓きずられて地霊ができた",
+      "cer": 0.1
+    },
+    {
+      "book": "PlatinumJungle",
+      "page_idx": 37,
+      "gt_text": "頼…む",
+      "prediction": "頼…む",
+      "cer": 0.0
+    },
+    {
+      "book": "PlatinumJungle",
+      "page_idx": 55,
+      "gt_text": "高校生のときにレプリカーナに引きこまれてから俺のいいなりだったおまえが",
+      "prediction": "高校生のときにレプリカーナに引きこまれてから俺のいないりだったおまえが",
+      "cer": 0.05714285714285714
+    },
+    {
+      "book": "PlatinumJungle",
+      "page_idx": 55,
+      "gt_text": "が…",
+      "prediction": "かっ…",
+      "cer": 1.0
+    },
+    {
+      "book": "PlatinumJungle",
+      "page_idx": 55,
+      "gt_text": "進化した俺の音には　おまえはもういらなかったんだよ！",
+      "prediction": "進化した俺の音にはおまえはもういらなかったんだよ！",
+      "cer": 0.0
+    },
+    {
+      "book": "PlatinumJungle",
+      "page_idx": 20,
+      "gt_text": "ひとりで死ぬのも生き残るのもいやだよ",
+      "prediction": "ひとりで死ぬのも生き残るのもいやだよ",
+      "cer": 0.0
+    },
+    {
+      "book": "PlatinumJungle",
+      "page_idx": 20,
+      "gt_text": "生かしてもらってるのは俺のほうだよ",
+      "prediction": "生かしてもらってるのは俺のほうだよ",
+      "cer": 0.0
+    },
+    {
+      "book": "PlatinumJungle",
+      "page_idx": 20,
+      "gt_text": "これって一種の食物連鎖だな",
+      "prediction": "これって一種の食物連鎖だな",
+      "cer": 0.0
+    },
+    {
+      "book": "AosugiruHaru",
+      "page_idx": 77,
+      "gt_text": "なんだよなんか用",
+      "prediction": "なんだよなんか用",
+      "cer": 0.0
+    },
+    {
+      "book": "AosugiruHaru",
+      "page_idx": 77,
+      "gt_text": "悪いけど俺忙しいから",
+      "prediction": "悪いけど俺忙しいから",
+      "cer": 0.0
+    },
+    {
+      "book": "AosugiruHaru",
+      "page_idx": 77,
+      "gt_text": "今日はめずらしく早く終わったよー。今から寝るところ♡ヒカルはどう？トワ",
+      "prediction": "今日はめずらしく早く終わったよーー\n今日はめずらしく早く急速ところで\nヒカルはどう？\nヒカルはどう？",
+      "cer": 0.5428571428571428
+    },
+    {
+      "book": "YukiNoFuruMachi",
+      "page_idx": 76,
+      "gt_text": "マイペースなだけかもしれない",
+      "prediction": "マイペースなだけかもしれない",
+      "cer": 0.0
+    },
+    {
+      "book": "YukiNoFuruMachi",
+      "page_idx": 76,
+      "gt_text": "あなたにです",
+      "prediction": "あなたにです",
+      "cer": 0.0
+    },
+    {
+      "book": "YukiNoFuruMachi",
+      "page_idx": 41,
+      "gt_text": "高校生活は毎日が楽しくて",
+      "prediction": "高校生活は毎日が楽しくて",
+      "cer": 0.0
+    },
+    {
+      "book": "YukiNoFuruMachi",
+      "page_idx": 41,
+      "gt_text": "え　いや　あのね",
+      "prediction": "えっいやねあの",
+      "cer": 0.5
+    },
+    {
+      "book": "YukiNoFuruMachi",
+      "page_idx": 41,
+      "gt_text": "そこどかんか",
+      "prediction": "そこどかんか",
+      "cer": 0.0
+    },
+    {
+      "book": "UchuKigekiM774",
+      "page_idx": 7,
+      "gt_text": "実はカツラの人気俳優Ｋ・Ｔ",
+      "prediction": "実はカツラの人気俳優Ｋ・ト",
+      "cer": 0.07692307692307693
+    },
+    {
+      "book": "UchuKigekiM774",
+      "page_idx": 7,
+      "gt_text": "そして僕は自ら芸能界を去る事にしたんだ…",
+      "prediction": "そして僕は自ら芸能界を去る事にしたんだ…",
+      "cer": 0.0
+    },
+    {
+      "book": "UchuKigekiM774",
+      "page_idx": 7,
+      "gt_text": "本物の十条にはよく会ったよ僕の十条を喜んでくれてねいい男だった",
+      "prediction": "本物の十条にはよく会ったよ僕の十条を喜んでくれてねいい男だった",
+      "cer": 0.0
+    },
+    {
+      "book": "UchuKigekiM774",
+      "page_idx": 30,
+      "gt_text": "やめろ",
+      "prediction": "やめろ",
+      "cer": 0.0
+    },
+    {
+      "book": "UchuKigekiM774",
+      "page_idx": 30,
+      "gt_text": "俺達はこうして遠い異国の地で家族と離れ労働者として働き続けている…すべてはセッツ王国繁栄のためそして家族のためと思っていた！しかし年に１度本国に帰る事も家族との手紙のやりとりも許されていない",
+      "prediction": "俺達はこうして遠い異国の地で家族で離れ労働者として働き続けている…すべてはセッツ王国緊栄のため そして家族のためと思っていたにし しかし年に１度本国に帰る事も家族との手紙のやりとりも許されていない",
+      "cer": 0.042105263157894736
+    },
+    {
+      "book": "UchuKigekiM774",
+      "page_idx": 30,
+      "gt_text": "なんだぁこの女は…痛ぇ目にあいてぇのか",
+      "prediction": "なんだぁ…この女は…痛ぇ目にあいてぇのか",
+      "cer": 0.05263157894736842
+    },
+    {
+      "book": "UchuKigekiM774",
+      "page_idx": 72,
+      "gt_text": "大西さ～ん大西さんいませんかぁーっ",
+      "prediction": "大西さん大西さんいませんかあーっ",
+      "cer": 0.11764705882352941
+    },
+    {
+      "book": "UchuKigekiM774",
+      "page_idx": 72,
+      "gt_text": "はあ",
+      "prediction": "はあ",
+      "cer": 0.0
+    },
+    {
+      "book": "UchuKigekiM774",
+      "page_idx": 72,
+      "gt_text": "う…な…何を…",
+      "prediction": "う…な…何を…",
+      "cer": 0.0
+    },
+    {
+      "book": "HisokaReturns",
+      "page_idx": 21,
+      "gt_text": "行ってきます",
+      "prediction": "行ってきます",
+      "cer": 0.0
+    },
+    {
+      "book": "HisokaReturns",
+      "page_idx": 21,
+      "gt_text": "日曜だってのに雨の中いったいどこへ…!?",
+      "prediction": "日曜だってのに雨の中いったいどこへ…？",
+      "cer": 0.1
+    },
+    {
+      "book": "HisokaReturns",
+      "page_idx": 21,
+      "gt_text": "出かけたのか？",
+      "prediction": "出かけたのか？",
+      "cer": 0.0
+    },
+    {
+      "book": "HisokaReturns",
+      "page_idx": 33,
+      "gt_text": "着がえ　ここに置いとくから",
+      "prediction": "着がえここに置いとくから",
+      "cer": 0.0
+    },
+    {
+      "book": "HisokaReturns",
+      "page_idx": 33,
+      "gt_text": "ん………わかった…",
+      "prediction": "ん………わかった…",
+      "cer": 0.0
+    },
+    {
+      "book": "HisokaReturns",
+      "page_idx": 33,
+      "gt_text": "あら！あなたは？",
+      "prediction": "あら！あなたは？",
+      "cer": 0.0
+    },
+    {
+      "book": "HisokaReturns",
+      "page_idx": 67,
+      "gt_text": "私が許さないから！",
+      "prediction": "私が許さないから！",
+      "cer": 0.0
+    },
+    {
+      "book": "HisokaReturns",
+      "page_idx": 67,
+      "gt_text": "あなたたちふたりとも……………",
+      "prediction": "あなたたちふたりとも………",
+      "cer": 0.13333333333333333
+    },
+    {
+      "book": "HisokaReturns",
+      "page_idx": 67,
+      "gt_text": "バカッ恩知らず！",
+      "prediction": "バカッ\n恩知らず！",
+      "cer": 0.0
+    },
+    {
+      "book": "JijiBabaFight",
+      "page_idx": 47,
+      "gt_text": "なんだ泣いてたのか",
+      "prediction": "なんだ泣いてたのかい",
+      "cer": 0.1111111111111111
+    },
+    {
+      "book": "JijiBabaFight",
+      "page_idx": 47,
+      "gt_text": "わたしの剣のつかのルビーをあの娘に届けておくれ",
+      "prediction": "わたしの剣のつかのルビーをあの娘に届けておくれ",
+      "cer": 0.0
+    },
+    {
+      "book": "JijiBabaFight",
+      "page_idx": 47,
+      "gt_text": "特にあの家の娘‥‥",
+      "prediction": "特にあの家の娘・・・・",
+      "cer": 0.4444444444444444
+    },
+    {
+      "book": "JijiBabaFight",
+      "page_idx": 56,
+      "gt_text": "ぼくはそれでも渚さんが好きだ!!",
+      "prediction": "ぼくはそれでも\n者さんが好きだ！！",
+      "cer": 0.1875
+    },
+    {
+      "book": "JijiBabaFight",
+      "page_idx": 56,
+      "gt_text": "おーい吉村の",
+      "prediction": "おーい吉村の",
+      "cer": 0.0
+    },
+    {
+      "book": "JijiBabaFight",
+      "page_idx": 66,
+      "gt_text": "見て見てー",
+      "prediction": "見て見てー",
+      "cer": 0.0
+    },
+    {
+      "book": "JijiBabaFight",
+      "page_idx": 66,
+      "gt_text": "けっこー平気ーひいおばあさんカラフトマスだったからー",
+      "prediction": "けっこー平気ーー\nいおばあさんカラフマスだったからー",
+      "cer": 0.07692307692307693
+    },
+    {
+      "book": "JijiBabaFight",
+      "page_idx": 66,
+      "gt_text": "‥‥いまなんていった!?",
+      "prediction": "‥‥いまなんていった!?",
+      "cer": 0.0
+    },
+    {
+      "book": "SonokiDeABC",
+      "page_idx": 29,
+      "gt_text": "で………できないよ久我さんのこと忘れるなんて",
+      "prediction": "で……でさないよ久我さんのこと忘れるなんて",
+      "cer": 0.09090909090909091
+    },
+    {
+      "book": "SonokiDeABC",
+      "page_idx": 29,
+      "gt_text": "こたろーちゃん！！",
+      "prediction": "こたろーちゃん!!",
+      "cer": 0.2222222222222222
+    },
+    {
+      "book": "SonokiDeABC",
+      "page_idx": 75,
+      "gt_text": "な・・・なんだいまの!?",
+      "prediction": "な…なんだいまの!?",
+      "cer": 0.25
+    },
+    {
+      "book": "SonokiDeABC",
+      "page_idx": 75,
+      "gt_text": "帯刀さんっ!?",
+      "prediction": "帯刀さんっ!?",
+      "cer": 0.0
+    },
+    {
+      "book": "SonokiDeABC",
+      "page_idx": 28,
+      "gt_text": "じゃーまた学校でねっ♡",
+      "prediction": "じゃーまた学校でねっ♡",
+      "cer": 0.0
+    },
+    {
+      "book": "SonokiDeABC",
+      "page_idx": 28,
+      "gt_text": "たっ••••••",
+      "prediction": "たっ……",
+      "cer": 0.75
+    },
+    {
+      "book": "SonokiDeABC",
+      "page_idx": 28,
+      "gt_text": "キスのことはあやまる\nあまりにきみがかわいくてつい••••••",
+      "prediction": "キスのことはあやまる\nあまりにきみがかわいくてつい……",
+      "cer": 0.2
+    },
+    {
+      "book": "ToutaMairimasu",
+      "page_idx": 65,
+      "gt_text": "キミたちが道場へ入ることを許可する。",
+      "prediction": "キミたちが道場へ入ることを許可する。",
+      "cer": 0.0
+    },
+    {
+      "book": "ToutaMairimasu",
+      "page_idx": 65,
+      "gt_text": "わかったよ、脱いできます。",
+      "prediction": "わかったよ、脱いできます。",
+      "cer": 0.0
+    },
+    {
+      "book": "ToutaMairimasu",
+      "page_idx": 65,
+      "gt_text": "じゃ、始めようか赤坂さん！",
+      "prediction": "じゃ、始めようか赤坂さん！",
+      "cer": 0.0
+    },
+    {
+      "book": "ToutaMairimasu",
+      "page_idx": 30,
+      "gt_text": "しかも闘う場所は板の間ーーカカトを下に密着させずに、無駄を除いた下半身の動きが必要になってくる。つまり「スリ足」で素速く動く事が勝ちにつながるってわけだ！！",
+      "prediction": "しかも瞬っ壊所は板の間ーカカトを下に密着させずに、無駄を除いた下半身の動きが必要になってる。つまり「スリ足」で素速く動く事が勝ちにつながるってわけだ！！",
+      "cer": 0.0641025641025641
+    },
+    {
+      "book": "ToutaMairimasu",
+      "page_idx": 30,
+      "gt_text": "ならば剣力の優劣は、その上半身を支える下半身が決める事になる！",
+      "prediction": "ならば剣力の優劣は、その上半身を支える下半身が決める事になる！",
+      "cer": 0.0
+    },
+    {
+      "book": "ToutaMairimasu",
+      "page_idx": 30,
+      "gt_text": "････････････",
+      "prediction": "････････････",
+      "cer": 0.0
+    },
+    {
+      "book": "ToutaMairimasu",
+      "page_idx": 35,
+      "gt_text": "踏み込みが段違いに強い！！",
+      "prediction": "路み込みが段違いに強い！！",
+      "cer": 0.07692307692307693
+    },
+    {
+      "book": "HeiseiJimen",
+      "page_idx": 31,
+      "gt_text": "えっ",
+      "prediction": "えっ",
+      "cer": 0.0
+    },
+    {
+      "book": "HeiseiJimen",
+      "page_idx": 31,
+      "gt_text": "全て警察の上層部に圧力をかけて揉み消しとるらしいんじゃ!!!!",
+      "prediction": "全て警察の上層部に压をかけて揉み消しとららしいんです！！",
+      "cer": 0.2903225806451613
+    },
+    {
+      "book": "HeiseiJimen",
+      "page_idx": 31,
+      "gt_text": "なに〜〜〜〜〜っ!!??",
+      "prediction": "なに〜〜〜〜っ!!??",
+      "cer": 0.08333333333333333
+    },
+    {
+      "book": "HeiseiJimen",
+      "page_idx": 100,
+      "gt_text": "ク…クソジジィ〜〜ッ\n離せよっ",
+      "prediction": "ク…クソジジィ〜〜ッ離せよっ",
+      "cer": 0.0
+    },
+    {
+      "book": "HeiseiJimen",
+      "page_idx": 100,
+      "gt_text": "わっ　な…なんじゃっ!!??",
+      "prediction": "わっな…なんじゃっ!!??",
+      "cer": 0.0
+    },
+    {
+      "book": "HeiseiJimen",
+      "page_idx": 100,
+      "gt_text": "オレはプロのカメラマンであーやって素人のヌードを撮ってるんだよ〜〜っ!!??",
+      "prediction": "オレはプロのカメラマンであーやって素人のヌードを撮ってるんだよ〜〜っ!!??",
+      "cer": 0.0
+    },
+    {
+      "book": "HeiseiJimen",
+      "page_idx": 60,
+      "gt_text": "このくたばり損いのオイボレがカッコつけてんじゃね〜よ",
+      "prediction": "このくたばり損いのオイボレがカッコつけてんじゃねーよ",
+      "cer": 0.038461538461538464
+    },
+    {
+      "book": "HeiseiJimen",
+      "page_idx": 60,
+      "gt_text": "こ…この入れ歯は!!??",
+      "prediction": "こ…この入れ歯は!?",
+      "cer": 0.16666666666666666
+    },
+    {
+      "book": "HeiseiJimen",
+      "page_idx": 60,
+      "gt_text": "畜生〜〜っ　このオカマ野郎ぶっ殺してやる〜〜〜っ",
+      "prediction": "畜生〜〜っ　このオカマ野郎ぶっ殺してやる〜〜〜っ",
+      "cer": 0.0
+    },
+    {
+      "book": "ParaisoRoad",
+      "page_idx": 59,
+      "gt_text": "大丈夫です我々がどんなに幻術にかかってもメカが後はやってくれます",
+      "prediction": "大丈夫です我々がどんなに幻術にかかってもメカが後はやってくれます",
+      "cer": 0.0
+    },
+    {
+      "book": "ParaisoRoad",
+      "page_idx": 59,
+      "gt_text": "か 髪が白くなったわよだ 大丈夫でしょうね",
+      "prediction": "か麗か白くなったわよだよ大丈夫でしょうね",
+      "cer": 0.15789473684210525
+    },
+    {
+      "book": "ParaisoRoad",
+      "page_idx": 59,
+      "gt_text": "さて解説をせねばなるまい",
+      "prediction": "さて解説をせねばるまい",
+      "cer": 0.08333333333333333
+    },
+    {
+      "book": "ParaisoRoad",
+      "page_idx": 93,
+      "gt_text": "あっ",
+      "prediction": "あっ",
+      "cer": 0.0
+    },
+    {
+      "book": "ParaisoRoad",
+      "page_idx": 93,
+      "gt_text": "すとっ",
+      "prediction": "どこ",
+      "cer": 1.0
+    },
+    {
+      "book": "ParaisoRoad",
+      "page_idx": 6,
+      "gt_text": "あんたこの街道ぞいはくわしいそうね",
+      "prediction": "あんたこの街道ぞはくわいそうね",
+      "cer": 0.11764705882352941
+    },
+    {
+      "book": "ParaisoRoad",
+      "page_idx": 6,
+      "gt_text": "まちがいねェあの娘っ子だ",
+      "prediction": "まちがいねェあの娘つ子だ",
+      "cer": 0.08333333333333333
+    },
+    {
+      "book": "YumeiroCooking",
+      "page_idx": 68,
+      "gt_text": "きいたの!!",
+      "prediction": "きいたの！！",
+      "cer": 0.3333333333333333
+    },
+    {
+      "book": "YumeiroCooking",
+      "page_idx": 68,
+      "gt_text": "せりか〜〜〜",
+      "prediction": "やってや～～～",
+      "cer": 1.1666666666666667
+    },
+    {
+      "book": "YumeiroCooking",
+      "page_idx": 57,
+      "gt_text": "でもさち子さんのお弁当はそうじゃないの",
+      "prediction": "でもさち子さんのお弁当はそうじゃないの",
+      "cer": 0.0
+    },
+    {
+      "book": "YumeiroCooking",
+      "page_idx": 57,
+      "gt_text": "清水くん!!",
+      "prediction": "清水くん！！",
+      "cer": 0.3333333333333333
+    },
+    {
+      "book": "YumeiroCooking",
+      "page_idx": 17,
+      "gt_text": "クレープかあ",
+      "prediction": "クレープかあ",
+      "cer": 0.0
+    },
+    {
+      "book": "YumeiroCooking",
+      "page_idx": 17,
+      "gt_text": "なんなんだきゅうに",
+      "prediction": "なんなんだきゅうに",
+      "cer": 0.0
+    },
+    {
+      "book": "YumeiroCooking",
+      "page_idx": 17,
+      "gt_text": "いまってどんなものでもクレープになってるもんねよっぽどのものじゃなきゃ",
+      "prediction": "いまってどんなものでもクレープになってるもんねよっぽどのものじゃなきゃ",
+      "cer": 0.0
+    },
+    {
+      "book": "RinToSiteSippuNoNaka",
+      "page_idx": 12,
+      "gt_text": "急げーーっこいつを陣屋に運ぶんだ！",
+      "prediction": "急げーーっ\nこいつを陣屋に運ぶんだ！",
+      "cer": 0.0
+    },
+    {
+      "book": "RinToSiteSippuNoNaka",
+      "page_idx": 12,
+      "gt_text": "幼少からすべてに天才だったわけではなく",
+      "prediction": "幼少からすべてに天才だったわけではない",
+      "cer": 0.05263157894736842
+    },
+    {
+      "book": "RinToSiteSippuNoNaka",
+      "page_idx": 12,
+      "gt_text": "一度何かを始めたらそれを極めるまで何年でも修行を続けるというーー",
+      "prediction": "一度何かを始めたらそれを極めるまで何年でも修業を続けるという――",
+      "cer": 0.09375
+    },
+    {
+      "book": "RinToSiteSippuNoNaka",
+      "page_idx": 138,
+      "gt_text": "鐵舟が駿府まで行き江戸無血開城の下交渉をしたことは書かれていなかった",
+      "prediction": "鐵舟が駿府まで行き江戸無血開城の下交渉をしたことは書かれていなかった",
+      "cer": 0.0
+    },
+    {
+      "book": "RinToSiteSippuNoNaka",
+      "page_idx": 138,
+      "gt_text": "騒ぐ周囲に対して鐵舟は言った",
+      "prediction": "騒ぐ周囲に対して鐵舟は言った",
+      "cer": 0.0
+    },
+    {
+      "book": "RinToSiteSippuNoNaka",
+      "page_idx": 138,
+      "gt_text": "後世に名も残らなくていい",
+      "prediction": "後世に名も残らなくていい",
+      "cer": 0.0
+    },
+    {
+      "book": "RinToSiteSippuNoNaka",
+      "page_idx": 3,
+      "gt_text": "いまの男逃がすな",
+      "prediction": "いまの男逃がすな",
+      "cer": 0.0
+    },
+    {
+      "book": "RinToSiteSippuNoNaka",
+      "page_idx": 3,
+      "gt_text": "今回は官軍の勝ち戦に決ってるのう",
+      "prediction": "今回は官軍の勝ち戦に決ってるのう",
+      "cer": 0.0
+    },
+    {
+      "book": "YoumaKourin",
+      "page_idx": 7,
+      "gt_text": "何なのだあれはっ！？",
+      "prediction": "何なのだあれはっ！？",
+      "cer": 0.0
+    },
+    {
+      "book": "YoumaKourin",
+      "page_idx": 7,
+      "gt_text": "御代官あれをっ",
+      "prediction": "御代官あれをっ",
+      "cer": 0.0
+    },
+    {
+      "book": "YoumaKourin",
+      "page_idx": 7,
+      "gt_text": "な････何だ！？",
+      "prediction": "な・・・・何だ！？",
+      "cer": 0.4444444444444444
+    },
+    {
+      "book": "YoumaKourin",
+      "page_idx": 21,
+      "gt_text": "おれたち一族に伝わる邪気を消し飛ばせる聖剣なんだ",
+      "prediction": "おれたち一族に伝わる邪気を消し飛ばせる聖剣なんだ",
+      "cer": 0.0
+    },
+    {
+      "book": "YoumaKourin",
+      "page_idx": 21,
+      "gt_text": "待て！！そんな事するな",
+      "prediction": "待て!!そんな事するな",
+      "cer": 0.18181818181818182
+    },
+    {
+      "book": "YoumaKourin",
+      "page_idx": 48,
+      "gt_text": "島原････西方の地････",
+      "prediction": "島原・・・・\n西方の地・・・・",
+      "cer": 0.5714285714285714
+    },
+    {
+      "book": "YoumaKourin",
+      "page_idx": 48,
+      "gt_text": "目に見えぬ力によって我々に脅威を与え続けてきた怨霊の正体はーー････",
+      "prediction": "目に見えぬ力によって我々に脅威を与え続けてきた怨霊の正体はーー・・・・",
+      "cer": 0.11428571428571428
+    },
+    {
+      "book": "YoumaKourin",
+      "page_idx": 48,
+      "gt_text": "聖なる戦い････キリシタンの決起････",
+      "prediction": "聖なる戦い・・・・キリシタンの決起・・・・",
+      "cer": 0.38095238095238093
+    },
+    {
+      "book": "OL_Lunch",
+      "page_idx": 62,
+      "gt_text": "さんりようこ",
+      "prediction": "さんりようこ",
+      "cer": 0.0
+    },
+    {
+      "book": "OL_Lunch",
+      "page_idx": 62,
+      "gt_text": "てゆーかね",
+      "prediction": "てゆーかね",
+      "cer": 0.0
+    },
+    {
+      "book": "OL_Lunch",
+      "page_idx": 62,
+      "gt_text": "でも収入安定しないよねー",
+      "prediction": "でも収安定しないよねー",
+      "cer": 0.08333333333333333
+    },
+    {
+      "book": "OL_Lunch",
+      "page_idx": 19,
+      "gt_text": "家事もできない彼氏もいない千里ゆうこ（25）",
+      "prediction": "家事もできない彼氏もいい千里もう２（２５）",
+      "cer": 0.22727272727272727
+    },
+    {
+      "book": "OL_Lunch",
+      "page_idx": 19,
+      "gt_text": "これなんて７年前に買ったやつ",
+      "prediction": "これなんて７年前に買ったやつ",
+      "cer": 0.0
+    },
+    {
+      "book": "OL_Lunch",
+      "page_idx": 24,
+      "gt_text": "ＯＬも資格や留学でハクをつけなきゃ！",
+      "prediction": "ＯＬも資格や留学でハクをつけなきゃ！",
+      "cer": 0.0
+    },
+    {
+      "book": "OL_Lunch",
+      "page_idx": 24,
+      "gt_text": "えっわざわざ？",
+      "prediction": "えっわざわざ？",
+      "cer": 0.0
+    },
+    {
+      "book": "OL_Lunch",
+      "page_idx": 24,
+      "gt_text": "義理とはいえ機会的すぎないか？",
+      "prediction": "義理とはいえ機械的すぎないか？",
+      "cer": 0.06666666666666667
+    },
+    {
+      "book": "PrayerHaNemurenai",
+      "page_idx": 7,
+      "gt_text": "……この件について自殺の動機なとを調べていたところ、",
+      "prediction": "……この件について自殺の動機なとを調べていたところ、",
+      "cer": 0.0
+    },
+    {
+      "book": "PrayerHaNemurenai",
+      "page_idx": 7,
+      "gt_text": "これによると、彼はクラスメート数人にパソコン通信を通して”死ね”“くたばれ”といったいわゆるイジメを受けていたようです。",
+      "prediction": "これによると、彼はクラスメート数人にパソコン通信を通して“死ね”くたばれ”といったいわゆるイジメを受けていたようです。",
+      "cer": 0.03333333333333333
+    },
+    {
+      "book": "PrayerHaNemurenai",
+      "page_idx": 7,
+      "gt_text": "さーて…",
+      "prediction": "さーて…",
+      "cer": 0.0
+    },
+    {
+      "book": "PrayerHaNemurenai",
+      "page_idx": 6,
+      "gt_text": "キャアアアアアア",
+      "prediction": "キャアアアアアアア",
+      "cer": 0.125
+    },
+    {
+      "book": "PrayerHaNemurenai",
+      "page_idx": 74,
+      "gt_text": "ここは前より面白そうだ。",
+      "prediction": "ここは前より面白そうだ。",
+      "cer": 0.0
+    },
+    {
+      "book": "PrayerHaNemurenai",
+      "page_idx": 74,
+      "gt_text": "悟朗さん、あれ…！",
+      "prediction": "悟朗さん、あれ…！",
+      "cer": 0.0
+    },
+    {
+      "book": "PrayerHaNemurenai",
+      "page_idx": 74,
+      "gt_text": "ヘンなの。なんだか皆、私達を見ていくような……",
+      "prediction": "ヘンなの。なんだか皆、私達を見ていくような……",
+      "cer": 0.0
+    },
+    {
+      "book": "ARMS",
+      "page_idx": 23,
+      "gt_text": "ドクン",
+      "prediction": "ドクン",
+      "cer": 0.0
+    },
+    {
+      "book": "ARMS",
+      "page_idx": 23,
+      "gt_text": "おいっ",
+      "prediction": "おいっ",
+      "cer": 0.0
+    },
+    {
+      "book": "ARMS",
+      "page_idx": 8,
+      "gt_text": "こんなガスでごまかせるといいんだけど.......",
+      "prediction": "こんなガスでごまかせるといいかんだけど……",
+      "cer": 0.32
+    },
+    {
+      "book": "ARMS",
+      "page_idx": 8,
+      "gt_text": "アン....",
+      "prediction": "ブン……",
+      "cer": 0.8333333333333334
+    },
+    {
+      "book": "ARMS",
+      "page_idx": 8,
+      "gt_text": "スカラ・ニュートリノでスキャンされたら役立たず.......",
+      "prediction": "スカフラートリン\nでスキルをまだね\nなのだきゃさなぜ",
+      "cer": 0.7333333333333333
+    },
+    {
+      "book": "ARMS",
+      "page_idx": 76,
+      "gt_text": "デビッド\n少しずつ前進しろ",
+      "prediction": "デビッド少しずつ前進しろ",
+      "cer": 0.0
+    },
+    {
+      "book": "ARMS",
+      "page_idx": 76,
+      "gt_text": "ズッ",
+      "prediction": "ズッ",
+      "cer": 0.0
+    },
+    {
+      "book": "ARMS",
+      "page_idx": 76,
+      "gt_text": "１５m前進\n今のところまだ何もない.....",
+      "prediction": "15ｍ前進今日のところまだ何もない…",
+      "cer": 0.42857142857142855
+    },
+    {
+      "book": "MutekiBoukenSyakuma",
+      "page_idx": 53,
+      "gt_text": "イルベスなぜ止めてくれなかったの？",
+      "prediction": "イルベスなぜ止めてくれたかったの？",
+      "cer": 0.058823529411764705
+    },
+    {
+      "book": "MutekiBoukenSyakuma",
+      "page_idx": 53,
+      "gt_text": "わわかったすまなかったよ",
+      "prediction": "わわかったすまなかったよ",
+      "cer": 0.0
+    },
+    {
+      "book": "MutekiBoukenSyakuma",
+      "page_idx": 53,
+      "gt_text": "わかりゃいいんだわかりゃあ",
+      "prediction": "わかりゃいいんだわかりゃあ",
+      "cer": 0.0
+    },
+    {
+      "book": "MutekiBoukenSyakuma",
+      "page_idx": 84,
+      "gt_text": "え？",
+      "prediction": "え？",
+      "cer": 0.0
+    },
+    {
+      "book": "MutekiBoukenSyakuma",
+      "page_idx": 74,
+      "gt_text": "一か月前から山に住みついて何人も旅人が襲われたそうだ",
+      "prediction": "一ヶ月前から山に住みついて何人も旅人が誘われたそうだ",
+      "cer": 0.07692307692307693
+    },
+    {
+      "book": "MutekiBoukenSyakuma",
+      "page_idx": 74,
+      "gt_text": "約束してシャクマカッときたら三つまで数えて",
+      "prediction": "約束してシャクマカッときたら三つまで数えて",
+      "cer": 0.0
+    },
+    {
+      "book": "SamayoeruSyonenNiJunaiWo",
+      "page_idx": 16,
+      "gt_text": "部屋入ってて♡",
+      "prediction": "ヘッ\n部屋人ってて♡",
+      "cer": 0.42857142857142855
+    },
+    {
+      "book": "SamayoeruSyonenNiJunaiWo",
+      "page_idx": 16,
+      "gt_text": "コインが...",
+      "prediction": "コインガ…",
+      "cer": 0.5714285714285714
+    },
+    {
+      "book": "SamayoeruSyonenNiJunaiWo",
+      "page_idx": 16,
+      "gt_text": "あった",
+      "prediction": "あった",
+      "cer": 0.0
+    },
+    {
+      "book": "SamayoeruSyonenNiJunaiWo",
+      "page_idx": 85,
+      "gt_text": "いえ…すいません　何かイメージ違ってて",
+      "prediction": "いえ…すいません何かイメージ違ってて",
+      "cer": 0.0
+    },
+    {
+      "book": "SamayoeruSyonenNiJunaiWo",
+      "page_idx": 85,
+      "gt_text": "そりゃそーよね\n弁護士先生の弟がこんなホームレスのロクデナシじゃねー",
+      "prediction": "そりゃそーよね\n弁護士先生の弟がこんなホームレスのロクデナシじゃねー",
+      "cer": 0.0
+    },
+    {
+      "book": "SamayoeruSyonenNiJunaiWo",
+      "page_idx": 85,
+      "gt_text": "よかったじゃない州路　よーやくカタギな役が巡って来たってコトで\n要！！",
+      "prediction": "要！！　よかったじゃない州路よーやくカタギな役が巡って来たってコトで",
+      "cer": 0.18181818181818182
+    },
+    {
+      "book": "SamayoeruSyonenNiJunaiWo",
+      "page_idx": 82,
+      "gt_text": "十二年前に生まれた兄貴の―",
+      "prediction": "十二年前に生まれた兄貴の",
+      "cer": 0.07692307692307693
+    },
+    {
+      "book": "SamayoeruSyonenNiJunaiWo",
+      "page_idx": 82,
+      "gt_text": "もしかして…哲視！？",
+      "prediction": "もしかして…哲視!?",
+      "cer": 0.2
+    },
+    {
+      "book": "SamayoeruSyonenNiJunaiWo",
+      "page_idx": 82,
+      "gt_text": "さっきの「刑務所」で思い出したけど...久須見一視弁護士って州路のお兄さんだったわよね",
+      "prediction": "さっきの「刑務所」で思い出したけど…久須見一條弁護士って州路のお兄さんだったわよね",
+      "cer": 0.09302325581395349
+    },
+    {
+      "book": "Count3DeKimeteAgeru",
+      "page_idx": 12,
+      "gt_text": "あんたたちそんなんだから冷遇されるんだよ!!",
+      "prediction": "あんたたちそんなだから冷遇されるんだよ!!",
+      "cer": 0.045454545454545456
+    },
+    {
+      "book": "Count3DeKimeteAgeru",
+      "page_idx": 12,
+      "gt_text": "まだまだっ!!",
+      "prediction": "まだまだっ！！",
+      "cer": 0.2857142857142857
+    },
+    {
+      "book": "Count3DeKimeteAgeru",
+      "page_idx": 12,
+      "gt_text": "一番強いやつだけが勝つんだ!!",
+      "prediction": "一番強いやつだけが勝つんだ!!",
+      "cer": 0.0
+    },
+    {
+      "book": "Count3DeKimeteAgeru",
+      "page_idx": 9,
+      "gt_text": "何だ今の？",
+      "prediction": "何だ今の？",
+      "cer": 0.0
+    },
+    {
+      "book": "Count3DeKimeteAgeru",
+      "page_idx": 9,
+      "gt_text": "な…",
+      "prediction": "な…",
+      "cer": 0.0
+    },
+    {
+      "book": "Count3DeKimeteAgeru",
+      "page_idx": 68,
+      "gt_text": "フン",
+      "prediction": "へっ",
+      "cer": 1.0
+    },
+    {
+      "book": "Count3DeKimeteAgeru",
+      "page_idx": 68,
+      "gt_text": "どひーっもー来た!!",
+      "prediction": "どひーっもー来た！！",
+      "cer": 0.2
+    },
+    {
+      "book": "Count3DeKimeteAgeru",
+      "page_idx": 68,
+      "gt_text": "こんな不祥事ははじめてだ!!",
+      "prediction": "こんなはじめは不じめてだ！！",
+      "cer": 0.42857142857142855
+    }
+  ]
+}
